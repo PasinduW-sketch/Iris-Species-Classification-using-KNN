@@ -3,7 +3,7 @@
 A simple and efficient Machine Learning project that identifies species of the Iris flower based on sepal and petal measurements. Developed as part of my engineering studies at KDU.
 
 ### 📝 Project Description
-This project uses the **K-Nearest Neighbors (KNN)** algorithm to classify three types of Iris flowers: **Setosa, Versicolor, and Virginica**. By analyzing four features—sepal length, sepal width, petal length, and petal width—the model can accurately predict the species of an unknown flower.
+This project uses the **K-Nearest Neighbors (KNN)** algorithm to classify three types of Iris flowers: **Setosa, Versicolor, and Virginica**. By analyzing four features - sepal length, sepal width, petal length, and petal width - the model can accurately predict the species of an unknown flower.
 
 ### 📊 Performance
 The model is well-generalized and highly reliable:
